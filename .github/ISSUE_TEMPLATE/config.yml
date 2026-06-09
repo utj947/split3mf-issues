@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Split3MF website
+    url: https://split3mf.com/
+    about: Try the latest public version of Split3MF.
+  - name: Release notes
+    url: https://github.com/utj947/split3mf-issues/releases
+    about: Check recent changes and fixes.

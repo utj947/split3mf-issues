@@ -1,0 +1,104 @@
+name: Bug report
+description: Report something that is broken or unexpected in Split3MF.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve Split3MF.
+
+        Split3MF processes 3MF files in the browser, so details about the file, browser, and exact workflow are especially helpful. Please do not attach private or proprietary 3MF files unless you are comfortable sharing them publicly.
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: Briefly describe the problem you ran into.
+      placeholder: "After uploading a painted 3MF file and selecting a color region, clicking Split shows an error instead of creating a new model."
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: List the exact steps someone else can follow to see the same issue.
+      placeholder: |
+        1. Open https://split3mf.com/
+        2. Upload a 3MF file from Bambu Studio
+        3. Select a color region in the viewer
+        4. Click Split
+        5. See the error
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+      description: What did you expect Split3MF to do?
+      placeholder: "The selected color region should become a separate 3MF model while the remaining model stays on the build plate."
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual result
+      description: What happened instead?
+      placeholder: "The viewer became blank, the part moved below the build plate, or the export failed with an error message."
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Affected area
+      description: Choose the part of Split3MF that seems related.
+      options:
+        - Uploading or parsing 3MF
+        - 3D viewer or selection
+        - Color-based split
+        - Model cut
+        - Connector or socket
+        - Download or export
+        - Login or usage tracking
+        - Website, privacy, or terms
+        - Not sure
+    validations:
+      required: true
+
+  - type: textarea
+    id: file-details
+    attributes:
+      label: 3MF file details
+      description: Share only public or non-sensitive details about the file.
+      placeholder: |
+        Source app: Bambu Studio / PrusaSlicer / other
+        File size: 12 MB
+        Painted colors: 4
+        Notes: happens only after using color painting / connectors / cut
+
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Include OS, browser, device, and Split3MF version if visible.
+      placeholder: "Windows 11, Chrome 126, desktop, Split3MF 2.1.0"
+    validations:
+      required: true
+
+  - type: textarea
+    id: media
+    attributes:
+      label: Screenshots, videos, or console logs
+      description: Paste screenshots, short videos, browser console errors, or other clues if they help explain the issue.
+      placeholder: "Drag screenshots here or paste any browser console error text."
+
+  - type: textarea
+    id: additional-context
+    attributes:
+      label: Additional context
+      description: Add anything else that may help reproduce or understand the problem.
+      placeholder: "This started after the latest release, or this works with one file but fails with another similar file."
