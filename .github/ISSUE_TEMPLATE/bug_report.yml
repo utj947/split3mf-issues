@@ -11,10 +11,3 @@ body:
       placeholder: "What happened? What did you expect instead?"
     validations:
       required: true
-
-  - type: textarea
-    id: files
-    attributes:
-      label: Files
-      description: Optional. Drag and drop screenshots, logs, or public sample files here.
-      placeholder: "Attach files here if needed."

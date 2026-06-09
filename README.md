@@ -9,7 +9,7 @@ The application source code is maintained separately in a private repository. Pl
 1. Open the **[Issues](https://github.com/utj947/split3mf-issues/issues)** tab.
 2. Click **[New Issue](https://github.com/utj947/split3mf-issues/issues/new/choose)**.
 3. Choose **Bug report** or **Feature request**.
-4. Add a title, description, and any files if needed.
+4. Add a title and description. Attach files in the description box if needed.
 
 ## Release Notes
 

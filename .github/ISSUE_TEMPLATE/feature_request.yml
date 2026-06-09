@@ -11,10 +11,3 @@ body:
       placeholder: "What would you like Split3MF to support or improve?"
     validations:
       required: true
-
-  - type: textarea
-    id: files
-    attributes:
-      label: Files
-      description: Optional. Drag and drop screenshots, mockups, or public sample files here.
-      placeholder: "Attach files here if needed."
