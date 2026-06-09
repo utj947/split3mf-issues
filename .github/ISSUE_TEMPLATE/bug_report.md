@@ -1,32 +1,32 @@
 ---
 name: Bug report
-about: 프로그램에 발생한 버그나 오류를 제보해 주세요.
+about: Create a report to help us improve the application.
 title: "[BUG] "
 labels: bug
 assignees: ''
 
 ---
 
-**버그 설명**
-버그에 대한 명확하고 간결한 설명을 적어주세요.
+**Describe the bug**
+A clear and concise description of what the bug is.
 
-**재현 방법**
-버그를 재현하기 위한 단계를 적어주세요:
-1. '...'로 이동
-2. '...' 클릭
-3. '...'로 스크롤
-4. 오류 발생 확인
+**To Reproduce**
+Steps to reproduce the behavior:
+1. Go to '...'
+2. Click on '....'
+3. Scroll down to '....'
+4. See error
 
-**예상되는 정상 동작**
-정상적이라면 어떻게 작동해야 하는지 명확하게 적어주세요.
+**Expected behavior**
+A clear and concise description of what you expected to happen.
 
-**스크린샷**
-문제를 설명하는 데 도움이 된다면 스크린샷이나 동영상을 첨부해 주세요.
+**Screenshots**
+If applicable, add screenshots or videos to help explain your problem.
 
-**환경 정보:**
- - OS: [예: Windows 11, macOS]
- - 브라우저 (웹 기반인 경우): [예: Chrome, Safari]
- - 버전: [예: v1.0.0]
+**Environment details:**
+ - OS: [e.g. Windows 11, macOS]
+ - Browser (if web-based): [e.g. Chrome, Safari]
+ - Version: [e.g. v1.0.0]
 
-**추가 정보**
-버그에 대한 다른 문맥이나 정보가 있다면 여기에 적어주세요.
+**Additional context**
+Add any other context about the problem here.

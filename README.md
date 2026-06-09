@@ -1,15 +1,15 @@
 # Split3MF Issues
 
-이 레포지토리는 **Split3MF**의 버그 제보, 기능 제안 및 업데이트 내역(Release Notes)을 공유하기 위한 공개 레포지토리입니다.
-메인 프로젝트 소스 코드는 비공개(Private)로 관리되고 있습니다.
+This repository is for tracking bug reports, feature requests, and release notes for **Split3MF**.
+The main project source code is managed in a private repository.
 
-## 버그 제보 및 기능 제안 방법
+## How to Report Bugs or Request Features
 
-1. 상단의 **[Issues](../../issues)** 탭을 클릭합니다.
-2. **New Issue** 버튼을 클릭합니다.
-3. **Bug report**(버그 제보) 또는 **Feature request**(기능 제안) 템플릿을 선택하여 내용을 작성해 주세요.
-4. 제출해 주시면 확인 후 최대한 빠르게 답변드리거나 반영하겠습니다.
+1. Click on the **[Issues](../../issues)** tab at the top.
+2. Click the **New Issue** button.
+3. Select either the **Bug report** or **Feature request** template and fill out the details.
+4. Once submitted, we will review and respond or apply the changes as quickly as possible.
 
-## 업데이트 확인
+## Release Notes
 
-새로운 기능 추가 및 버그 수정 내역은 **[Releases](../../releases)** 탭에서 확인하실 수 있습니다.
+You can check out new features and bug fixes in the **[Releases](../../releases)** tab.
