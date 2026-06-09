@@ -1,80 +1,20 @@
 name: Feature request
-description: Suggest an improvement or new workflow for Split3MF.
-title: "[Feature]: "
+description: Suggest an improvement for Split3MF.
+title: "[Feature] "
 labels: ["enhancement"]
 body:
-  - type: markdown
-    attributes:
-      value: |
-        Thanks for helping shape Split3MF.
-
-        Concrete workflows are the most useful: what file you are working with, what you are trying to split or cut, and what slows you down today.
-
   - type: textarea
-    id: problem
+    id: description
     attributes:
-      label: Problem or workflow
-      description: What are you trying to do, and what is difficult today?
-      placeholder: "I often need to split painted Bambu 3MF files into separate printable parts, but I need a way to preview each exported part before downloading."
+      label: Description
+      description: Describe the feature you want.
+      placeholder: "What would you like Split3MF to support or improve?"
     validations:
       required: true
 
   - type: textarea
-    id: proposal
+    id: files
     attributes:
-      label: Proposed solution
-      description: Describe the feature or behavior you would like to see.
-      placeholder: "Add a preview step that lets me switch between Model 1, Model 2, and Model 3, then download only the selected result."
-    validations:
-      required: true
-
-  - type: dropdown
-    id: area
-    attributes:
-      label: Related area
-      description: Choose the part of Split3MF this request belongs to.
-      options:
-        - Uploading or parsing 3MF
-        - 3D viewer or selection
-        - Color-based split
-        - Model cut
-        - Connector or socket
-        - Download or export
-        - Login or usage tracking
-        - Website, privacy, or terms
-        - Not sure
-    validations:
-      required: true
-
-  - type: dropdown
-    id: impact
-    attributes:
-      label: Impact
-      description: How important is this to your workflow?
-      options:
-        - Nice to have
-        - Improves a frequent workflow
-        - Blocks my current workflow
-    validations:
-      required: true
-
-  - type: textarea
-    id: alternatives
-    attributes:
-      label: Workarounds or alternatives
-      description: What do you do today instead?
-      placeholder: "I currently open the file in a slicer, manually separate parts, or export multiple temporary files."
-
-  - type: textarea
-    id: examples
-    attributes:
-      label: Examples or references
-      description: Add screenshots, links, or public sample files that explain the request.
-      placeholder: "A public model, screenshot, or slicer workflow that shows the desired behavior."
-
-  - type: textarea
-    id: additional-context
-    attributes:
-      label: Additional context
-      description: Anything else that would help evaluate the request.
-      placeholder: "This would mainly help Bambu Studio painted files, large models, mobile users, or repeated export workflows."
+      label: Files
+      description: Optional. Drag and drop screenshots, mockups, or public sample files here.
+      placeholder: "Attach files here if needed."
