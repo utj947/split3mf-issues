@@ -1,4 +1,4 @@
-# **(https://split3mf.com)**
+# **https://split3mf.com**
 # Split3MF Issues
 
 This public repository tracks bug reports, feature requests, and release notes for **Split3MF**.
